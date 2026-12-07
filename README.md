@@ -1,6 +1,6 @@
 # Application Tracking System using Gemini Pro
 
-By [<b>Hema Kalyan Murapaka</b>](https://hemakalyan.netlify.app)
+
 
 Connect with me on social media and explore my work:
 
